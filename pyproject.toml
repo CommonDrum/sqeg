@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqeg"
+version = "0.1.0"
+description = "Squegee – scaffolding CLI for C ECS projects"
+requires-python = ">=3.8"
+license = "MIT"
+
+[project.scripts]
+sqeg = "sqeg.cli:main"
